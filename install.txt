@@ -1,0 +1,1 @@
+py -m pip install mediapipe opencv-python playsound==1.2.2
